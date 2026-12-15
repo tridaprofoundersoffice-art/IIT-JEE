@@ -1,0 +1,1863 @@
+{
+  "version": 1,
+  "brand": {
+    "name": "TridaPro",
+    "tagline": "Measure. Improve. Succeed."
+  },
+  "exerciseTypes": [
+    {
+      "id": "ex1",
+      "type": "basic-objective",
+      "title": "Basic Objective Questions",
+      "short": "Exercise 1",
+      "level": "main"
+    },
+    {
+      "id": "ex2",
+      "type": "pyq-main",
+      "title": "Previous Year JEE Main Questions",
+      "short": "Exercise 2",
+      "level": "main"
+    },
+    {
+      "id": "ex3",
+      "type": "advanced-objective",
+      "title": "Advanced Objective Questions",
+      "short": "Exercise 3",
+      "level": "advanced"
+    },
+    {
+      "id": "ex4",
+      "type": "pyq-advanced",
+      "title": "Previous Year JEE Advanced Questions",
+      "short": "Exercise 4",
+      "level": "advanced"
+    }
+  ],
+  "volumes": [
+    {
+      "id": "m11-v1",
+      "title": "Mathematics · Volume 1",
+      "class": "11",
+      "subject": "mathematics",
+      "file": "/pdfs/mathematics/class-11/volume-1.pdf"
+    },
+    {
+      "id": "m11-v2",
+      "title": "Mathematics · Volume 2",
+      "class": "11",
+      "subject": "mathematics",
+      "file": "/pdfs/mathematics/class-11/volume-2.pdf"
+    },
+    {
+      "id": "m11-v3",
+      "title": "Mathematics · Volume 3",
+      "class": "11",
+      "subject": "mathematics",
+      "file": "/pdfs/mathematics/class-11/volume-3.pdf"
+    }
+  ],
+  "classes": [
+    {
+      "id": "11",
+      "name": "Class 11",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "name": "Mathematics",
+          "chapters": [
+            {
+              "id": "quadratic-equations",
+              "no": 1,
+              "title": "Quadratic Equations",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v1",
+                "from": 6,
+                "to": 24,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 6
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 12
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex1-questions.pdf"
+                  },
+                  "solutions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex1-solutions.pdf"
+                  },
+                  "questionCount": 50,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 162,
+                    "to": 163
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex2-questions.pdf"
+                  },
+                  "solutions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex2-solutions.pdf"
+                  },
+                  "questionCount": 60,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 162,
+                    "to": 163
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex3-questions.pdf"
+                  },
+                  "solutions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex3-solutions.pdf"
+                  },
+                  "questionCount": 55,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 162,
+                    "to": 163
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex4-questions.pdf"
+                  },
+                  "solutions": {
+                    "file": "/pdfs/mathematics/class-11/quadratic-equations/ex4-solutions.pdf"
+                  },
+                  "questionCount": 25,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 162,
+                    "to": 163
+                  }
+                }
+              ]
+            },
+            {
+              "id": "complex-numbers",
+              "no": 2,
+              "title": "Complex Numbers",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v1",
+                "from": 40,
+                "to": 59,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 40
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 47
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 60,
+                    "to": 64
+                  },
+                  "solutions": null,
+                  "questionCount": 65,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 164,
+                    "to": 165
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 65,
+                    "to": 71
+                  },
+                  "solutions": null,
+                  "questionCount": 70,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 164,
+                    "to": 165
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 72,
+                    "to": 77
+                  },
+                  "solutions": null,
+                  "questionCount": 65,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 164,
+                    "to": 165
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 78,
+                    "to": 83
+                  },
+                  "solutions": null,
+                  "questionCount": 40,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 164,
+                    "to": 165
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sequence-and-series",
+              "no": 3,
+              "title": "Sequence and Series",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v1",
+                "from": 84,
+                "to": 96,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 84
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 90
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 97,
+                    "to": 101
+                  },
+                  "solutions": null,
+                  "questionCount": 80,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 166,
+                    "to": 167
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 102,
+                    "to": 112
+                  },
+                  "solutions": null,
+                  "questionCount": 115,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 166,
+                    "to": 167
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 113,
+                    "to": 117
+                  },
+                  "solutions": null,
+                  "questionCount": 65,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 166,
+                    "to": 167
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 118,
+                    "to": 120
+                  },
+                  "solutions": null,
+                  "questionCount": 35,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 166,
+                    "to": 167
+                  }
+                }
+              ]
+            },
+            {
+              "id": "straight-lines",
+              "no": 4,
+              "title": "Straight Lines",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v1",
+                "from": 121,
+                "to": 140,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 121
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 129
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 141,
+                    "to": 145
+                  },
+                  "solutions": null,
+                  "questionCount": 75,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 168,
+                    "to": 169
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 146,
+                    "to": 151
+                  },
+                  "solutions": null,
+                  "questionCount": 60,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 168,
+                    "to": 169
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 152,
+                    "to": 158
+                  },
+                  "solutions": null,
+                  "questionCount": 80,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 168,
+                    "to": 169
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v1",
+                    "from": 159,
+                    "to": 161
+                  },
+                  "solutions": null,
+                  "questionCount": 20,
+                  "answerKey": {
+                    "volume": "m11-v1",
+                    "from": 168,
+                    "to": 169
+                  }
+                }
+              ]
+            },
+            {
+              "id": "sets-relations-function",
+              "no": 5,
+              "title": "Sets, Relations & Function",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v2",
+                "from": 6,
+                "to": 28,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 6
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 18
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 29,
+                    "to": 32
+                  },
+                  "solutions": null,
+                  "questionCount": 65,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 162,
+                    "to": 163
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 33,
+                    "to": 35
+                  },
+                  "solutions": null,
+                  "questionCount": 25,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 162,
+                    "to": 163
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 36,
+                    "to": 40
+                  },
+                  "solutions": null,
+                  "questionCount": 45,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 162,
+                    "to": 163
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 41,
+                    "to": 41
+                  },
+                  "solutions": null,
+                  "questionCount": 5,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 162,
+                    "to": 163
+                  }
+                }
+              ]
+            },
+            {
+              "id": "limits-and-derivatives",
+              "no": 6,
+              "title": "Limits and Derivatives",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v2",
+                "from": 42,
+                "to": 60,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 42
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 50
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 61,
+                    "to": 65
+                  },
+                  "solutions": null,
+                  "questionCount": 60,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 164,
+                    "to": 165
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 66,
+                    "to": 70
+                  },
+                  "solutions": null,
+                  "questionCount": 50,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 164,
+                    "to": 165
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 71,
+                    "to": 74
+                  },
+                  "solutions": null,
+                  "questionCount": 40,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 164,
+                    "to": 165
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 75,
+                    "to": 76
+                  },
+                  "solutions": null,
+                  "questionCount": 15,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 164,
+                    "to": 165
+                  }
+                }
+              ]
+            },
+            {
+              "id": "trigonometry",
+              "no": 7,
+              "title": "Trigonometry",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v2",
+                "from": 77,
+                "to": 97,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 77
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 86
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 98,
+                    "to": 103
+                  },
+                  "solutions": null,
+                  "questionCount": 75,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 166,
+                    "to": 167
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 104,
+                    "to": 111
+                  },
+                  "solutions": null,
+                  "questionCount": 75,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 166,
+                    "to": 167
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 112,
+                    "to": 116
+                  },
+                  "solutions": null,
+                  "questionCount": 60,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 166,
+                    "to": 167
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 117,
+                    "to": 120
+                  },
+                  "solutions": null,
+                  "questionCount": 25,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 166,
+                    "to": 167
+                  }
+                }
+              ]
+            },
+            {
+              "id": "statistics",
+              "no": 8,
+              "title": "Statistics",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v2",
+                "from": 121,
+                "to": 134,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 121
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 129
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 135,
+                    "to": 137
+                  },
+                  "solutions": null,
+                  "questionCount": 35,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 168,
+                    "to": 168
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 138,
+                    "to": 142
+                  },
+                  "solutions": null,
+                  "questionCount": 55,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 168,
+                    "to": 168
+                  }
+                }
+              ]
+            },
+            {
+              "id": "mathematical-reasoning",
+              "no": 9,
+              "title": "Mathematical Reasoning",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v2",
+                "from": 143,
+                "to": 151,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 143
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 148
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 152,
+                    "to": 155
+                  },
+                  "solutions": null,
+                  "questionCount": 40,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 169,
+                    "to": 170
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v2",
+                    "from": 156,
+                    "to": 161
+                  },
+                  "solutions": null,
+                  "questionCount": 65,
+                  "answerKey": {
+                    "volume": "m11-v2",
+                    "from": 169,
+                    "to": 170
+                  }
+                }
+              ]
+            },
+            {
+              "id": "circles",
+              "no": 10,
+              "title": "Circles",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v3",
+                "from": 6,
+                "to": 27,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 6
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 12
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 28,
+                    "to": 32
+                  },
+                  "solutions": null,
+                  "questionCount": 70,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 178,
+                    "to": 179
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 33,
+                    "to": 39
+                  },
+                  "solutions": null,
+                  "questionCount": 70,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 178,
+                    "to": 179
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 40,
+                    "to": 47
+                  },
+                  "solutions": null,
+                  "questionCount": 80,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 178,
+                    "to": 179
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 48,
+                    "to": 53
+                  },
+                  "solutions": null,
+                  "questionCount": 40,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 178,
+                    "to": 179
+                  }
+                }
+              ]
+            },
+            {
+              "id": "conic-sections",
+              "no": 11,
+              "title": "Conic Sections",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v3",
+                "from": 54,
+                "to": 81,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 54
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 66
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 82,
+                    "to": 87
+                  },
+                  "solutions": null,
+                  "questionCount": 80,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 180,
+                    "to": 181
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 88,
+                    "to": 100
+                  },
+                  "solutions": null,
+                  "questionCount": 125,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 180,
+                    "to": 181
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 101,
+                    "to": 108
+                  },
+                  "solutions": null,
+                  "questionCount": 85,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 180,
+                    "to": 181
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 109,
+                    "to": 115
+                  },
+                  "solutions": null,
+                  "questionCount": 55,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 180,
+                    "to": 181
+                  }
+                }
+              ]
+            },
+            {
+              "id": "binomial-theorem",
+              "no": 12,
+              "title": "Binomial Theorem",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v3",
+                "from": 116,
+                "to": 130,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 116
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 120
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 131,
+                    "to": 134
+                  },
+                  "solutions": null,
+                  "questionCount": 55,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 182,
+                    "to": 183
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 135,
+                    "to": 141
+                  },
+                  "solutions": null,
+                  "questionCount": 85,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 182,
+                    "to": 183
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 142,
+                    "to": 145
+                  },
+                  "solutions": null,
+                  "questionCount": 50,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 182,
+                    "to": 183
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 146,
+                    "to": 147
+                  },
+                  "solutions": null,
+                  "questionCount": 15,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 182,
+                    "to": 183
+                  }
+                }
+              ]
+            },
+            {
+              "id": "permutation-and-combination",
+              "no": 13,
+              "title": "Permutation and Combination",
+              "status": "live",
+              "learn": {
+                "volume": "m11-v3",
+                "from": 148,
+                "to": 159,
+                "sections": [
+                  {
+                    "label": "Theory",
+                    "page": 148
+                  },
+                  {
+                    "label": "Solved examples",
+                    "page": 154
+                  }
+                ]
+              },
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 160,
+                    "to": 163
+                  },
+                  "solutions": null,
+                  "questionCount": 60,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 184,
+                    "to": 185
+                  }
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 164,
+                    "to": 168
+                  },
+                  "solutions": null,
+                  "questionCount": 70,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 184,
+                    "to": 185
+                  }
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 169,
+                    "to": 174
+                  },
+                  "solutions": null,
+                  "questionCount": 60,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 184,
+                    "to": 185
+                  }
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "volume": "m11-v3",
+                    "from": 175,
+                    "to": 177
+                  },
+                  "solutions": null,
+                  "questionCount": 20,
+                  "answerKey": {
+                    "volume": "m11-v3",
+                    "from": 184,
+                    "to": 185
+                  }
+                }
+              ]
+            }
+          ],
+          "icon": "math"
+        },
+        {
+          "id": "physics",
+          "name": "Physics",
+          "chapters": [
+            {
+              "id": "unit-and-measurement-and-basic-math",
+              "no": 1,
+              "title": "Unit and Measurement and Basic Math",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "motion-in-straight-line",
+              "no": 2,
+              "title": "Motion in Straight Line",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "motion-in-a-plane-and-relative-motion",
+              "no": 3,
+              "title": "Motion in a plane and relative Motion",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "laws-of-motion-and-friction",
+              "no": 4,
+              "title": "Laws of Motion and Friction",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "work-energy-power",
+              "no": 5,
+              "title": "Work, Energy & Power",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "circular-motion",
+              "no": 6,
+              "title": "Circular motion",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "centre-of-mass",
+              "no": 7,
+              "title": "Centre of Mass",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "rotation-motion",
+              "no": 8,
+              "title": "Rotation Motion",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "gravitation",
+              "no": 9,
+              "title": "Gravitation",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "mechanical-properties-of-solid",
+              "no": 10,
+              "title": "Mechanical Properties of Solid",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "fluid-mechanics",
+              "no": 11,
+              "title": "Fluid Mechanics",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "shm",
+              "no": 12,
+              "title": "SHM",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "waves",
+              "no": 13,
+              "title": "Waves",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "thermal-physics",
+              "no": 14,
+              "title": "Thermal Physics",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "ktg-and-thermodynamics",
+              "no": 15,
+              "title": "KTG and Thermodynamics",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            }
+          ],
+          "icon": "physics"
+        },
+        {
+          "id": "chemistry",
+          "name": "Chemistry",
+          "chapters": [
+            {
+              "id": "structure-of-atom",
+              "no": 1,
+              "title": "Structure of Atom",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "periodic-properties",
+              "no": 2,
+              "title": "Periodic Properties",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "chemical-bonding",
+              "no": 3,
+              "title": "Chemical Bonding",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "mole-concept",
+              "no": 4,
+              "title": "Mole Concept",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "redox-reaction",
+              "no": 5,
+              "title": "Redox reaction",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "gaseous-state",
+              "no": 6,
+              "title": "Gaseous state",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "general-organic-chemistry",
+              "no": 7,
+              "title": "General Organic Chemistry",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "hydrocarbons",
+              "no": 8,
+              "title": "Hydrocarbons",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "hydrogen",
+              "no": 9,
+              "title": "Hydrogen",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "thermodynamics",
+              "no": 10,
+              "title": "Thermodynamics",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "chemical-equilibrium",
+              "no": 11,
+              "title": "Chemical Equilibrium",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "ionic-equilibrium",
+              "no": 12,
+              "title": "Ionic Equilibrium",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "s-block",
+              "no": 13,
+              "title": "S-Block",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "p-block-group-13-14",
+              "no": 14,
+              "title": "P-Block Group (13-14)",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "environment-chemistry",
+              "no": 15,
+              "title": "Environment Chemistry",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            }
+          ],
+          "icon": "chem"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Class 12",
+      "subjects": [
+        {
+          "id": "mathematics",
+          "name": "Mathematics",
+          "chapters": [
+            {
+              "id": "determinants-matrices",
+              "no": 1,
+              "title": "Determinants & Matrices",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "relation-function-ii-and-inverse-functions",
+              "no": 2,
+              "title": "Relation, Function-II and Inverse Functions",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "continuity-differentiability-differentiation",
+              "no": 3,
+              "title": "Continuity Differentiability & Differentiation",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "application-of-derivative",
+              "no": 4,
+              "title": "Application of Derivative",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "indefinite-integration",
+              "no": 5,
+              "title": "Indefinite Integration",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "definite-integration-area-under-curves",
+              "no": 6,
+              "title": "Definite Integration, Area under curves",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "differential-equations",
+              "no": 7,
+              "title": "Differential Equations",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "vectors-3-dimensional-geometry",
+              "no": 8,
+              "title": "Vectors & 3-Dimensional Geometry",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "probability",
+              "no": 9,
+              "title": "Probability",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            }
+          ],
+          "icon": "math"
+        },
+        {
+          "id": "physics",
+          "name": "Physics",
+          "chapters": [
+            {
+              "id": "electrostatic",
+              "no": 1,
+              "title": "Electrostatic",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "capacitors",
+              "no": 2,
+              "title": "Capacitors",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "current-electricity",
+              "no": 3,
+              "title": "Current Electricity",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "magnetic-effects-of-current",
+              "no": 4,
+              "title": "Magnetic Effects of Current",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "magnetism-and-matter",
+              "no": 5,
+              "title": "Magnetism and Matter",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "electromagnetic-induction",
+              "no": 6,
+              "title": "Electromagnetic Induction",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "alternating-current-and-electromagnetic-waves",
+              "no": 7,
+              "title": "Alternating Current and Electromagnetic Waves",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "ray-optics",
+              "no": 8,
+              "title": "Ray Optics",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "wave-optics",
+              "no": 9,
+              "title": "Wave Optics",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "modern-physics",
+              "no": 10,
+              "title": "Modern Physics",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "semi-conductor",
+              "no": 11,
+              "title": "Semi Conductor",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            }
+          ],
+          "icon": "physics"
+        },
+        {
+          "id": "chemistry",
+          "name": "Chemistry",
+          "chapters": [
+            {
+              "id": "solutions",
+              "no": 1,
+              "title": "Solutions",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "solid-states",
+              "no": 2,
+              "title": "Solid States",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "general-organic-chemistry-revision-isomerism",
+              "no": 3,
+              "title": "General Organic Chemistry (Revision) & Isomerism",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "alkyl-and-aryl-halide",
+              "no": 4,
+              "title": "Alkyl and aryl halide",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "alcohol-phenol-and-ether",
+              "no": 5,
+              "title": "Alcohol phenol and ether",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "aldehydes-and-ketones",
+              "no": 6,
+              "title": "Aldehydes and Ketones",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "biomolecules",
+              "no": 7,
+              "title": "Biomolecules",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "carboxylic-acids-and-derivatives",
+              "no": 8,
+              "title": "Carboxylic acids and Derivatives",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "amines",
+              "no": 9,
+              "title": "Amines",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "polymers",
+              "no": 10,
+              "title": "Polymers",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "p-block-elements-group-15-18",
+              "no": 11,
+              "title": "p-Block Elements (group 15-18)",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "metallurgy",
+              "no": 12,
+              "title": "Metallurgy",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "d-and-f-block-elements",
+              "no": 13,
+              "title": "d and f Block Elements",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "chemistry-in-everyday-life",
+              "no": 14,
+              "title": "Chemistry in Everyday Life",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "practical-organic-chemistry",
+              "no": 15,
+              "title": "Practical Organic Chemistry",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "qualitative-analysis",
+              "no": 16,
+              "title": "Qualitative analysis",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            },
+            {
+              "id": "coordination-compounds",
+              "no": 17,
+              "title": "Coordination compounds",
+              "status": "coming-soon",
+              "learn": null,
+              "exercises": []
+            }
+          ],
+          "icon": "chem"
+        }
+      ]
+    }
+  ]
+}
