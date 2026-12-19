@@ -193,9 +193,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 60,
-                    "to": 64
+                    "file": "/pdfs/mathematics/class-11/complex-numbers/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 65,
@@ -212,9 +210,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 65,
-                    "to": 71
+                    "file": "/pdfs/mathematics/class-11/complex-numbers/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 70,
@@ -231,9 +227,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 72,
-                    "to": 77
+                    "file": "/pdfs/mathematics/class-11/complex-numbers/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 65,
@@ -250,9 +244,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 78,
-                    "to": 83
+                    "file": "/pdfs/mathematics/class-11/complex-numbers/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 40,
@@ -292,9 +284,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 97,
-                    "to": 101
+                    "file": "/pdfs/mathematics/class-11/sequence-and-series/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 80,
@@ -311,9 +301,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 102,
-                    "to": 112
+                    "file": "/pdfs/mathematics/class-11/sequence-and-series/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 115,
@@ -330,9 +318,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 113,
-                    "to": 117
+                    "file": "/pdfs/mathematics/class-11/sequence-and-series/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 65,
@@ -349,9 +335,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 118,
-                    "to": 120
+                    "file": "/pdfs/mathematics/class-11/sequence-and-series/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 35,
@@ -391,9 +375,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 141,
-                    "to": 145
+                    "file": "/pdfs/mathematics/class-11/straight-lines/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 75,
@@ -410,9 +392,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 146,
-                    "to": 151
+                    "file": "/pdfs/mathematics/class-11/straight-lines/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 60,
@@ -429,9 +409,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 152,
-                    "to": 158
+                    "file": "/pdfs/mathematics/class-11/straight-lines/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 80,
@@ -448,9 +426,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v1",
-                    "from": 159,
-                    "to": 161
+                    "file": "/pdfs/mathematics/class-11/straight-lines/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 20,
@@ -490,9 +466,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 29,
-                    "to": 32
+                    "file": "/pdfs/mathematics/class-11/sets-relations-function/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 65,
@@ -509,9 +483,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 33,
-                    "to": 35
+                    "file": "/pdfs/mathematics/class-11/sets-relations-function/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 25,
@@ -528,9 +500,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 36,
-                    "to": 40
+                    "file": "/pdfs/mathematics/class-11/sets-relations-function/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 45,
@@ -547,9 +517,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 41,
-                    "to": 41
+                    "file": "/pdfs/mathematics/class-11/sets-relations-function/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 5,
@@ -589,9 +557,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 61,
-                    "to": 65
+                    "file": "/pdfs/mathematics/class-11/limits-and-derivatives/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 60,
@@ -608,9 +574,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 66,
-                    "to": 70
+                    "file": "/pdfs/mathematics/class-11/limits-and-derivatives/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 50,
@@ -627,9 +591,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 71,
-                    "to": 74
+                    "file": "/pdfs/mathematics/class-11/limits-and-derivatives/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 40,
@@ -646,9 +608,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 75,
-                    "to": 76
+                    "file": "/pdfs/mathematics/class-11/limits-and-derivatives/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 15,
@@ -688,9 +648,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 98,
-                    "to": 103
+                    "file": "/pdfs/mathematics/class-11/trigonometry/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 75,
@@ -707,9 +665,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 104,
-                    "to": 111
+                    "file": "/pdfs/mathematics/class-11/trigonometry/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 75,
@@ -726,9 +682,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 112,
-                    "to": 116
+                    "file": "/pdfs/mathematics/class-11/trigonometry/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 60,
@@ -745,9 +699,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 117,
-                    "to": 120
+                    "file": "/pdfs/mathematics/class-11/trigonometry/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 25,
@@ -787,9 +739,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 135,
-                    "to": 137
+                    "file": "/pdfs/mathematics/class-11/statistics/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 35,
@@ -806,9 +756,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 138,
-                    "to": 142
+                    "file": "/pdfs/mathematics/class-11/statistics/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 55,
@@ -848,9 +796,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 152,
-                    "to": 155
+                    "file": "/pdfs/mathematics/class-11/mathematical-reasoning/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 40,
@@ -867,9 +813,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v2",
-                    "from": 156,
-                    "to": 161
+                    "file": "/pdfs/mathematics/class-11/mathematical-reasoning/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 65,
@@ -909,9 +853,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 28,
-                    "to": 32
+                    "file": "/pdfs/mathematics/class-11/circles/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 70,
@@ -928,9 +870,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 33,
-                    "to": 39
+                    "file": "/pdfs/mathematics/class-11/circles/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 70,
@@ -947,9 +887,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 40,
-                    "to": 47
+                    "file": "/pdfs/mathematics/class-11/circles/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 80,
@@ -966,9 +904,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 48,
-                    "to": 53
+                    "file": "/pdfs/mathematics/class-11/circles/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 40,
@@ -1008,9 +944,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 82,
-                    "to": 87
+                    "file": "/pdfs/mathematics/class-11/conic-sections/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 80,
@@ -1027,9 +961,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 88,
-                    "to": 100
+                    "file": "/pdfs/mathematics/class-11/conic-sections/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 125,
@@ -1046,9 +978,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 101,
-                    "to": 108
+                    "file": "/pdfs/mathematics/class-11/conic-sections/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 85,
@@ -1065,9 +995,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 109,
-                    "to": 115
+                    "file": "/pdfs/mathematics/class-11/conic-sections/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 55,
@@ -1107,9 +1035,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 131,
-                    "to": 134
+                    "file": "/pdfs/mathematics/class-11/binomial-theorem/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 55,
@@ -1126,9 +1052,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 135,
-                    "to": 141
+                    "file": "/pdfs/mathematics/class-11/binomial-theorem/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 85,
@@ -1145,9 +1069,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 142,
-                    "to": 145
+                    "file": "/pdfs/mathematics/class-11/binomial-theorem/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 50,
@@ -1164,9 +1086,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 146,
-                    "to": 147
+                    "file": "/pdfs/mathematics/class-11/binomial-theorem/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 15,
@@ -1206,9 +1126,7 @@
                   "short": "Exercise 1",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 160,
-                    "to": 163
+                    "file": "/pdfs/mathematics/class-11/permutation-and-combination/ex1-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 60,
@@ -1225,9 +1143,7 @@
                   "short": "Exercise 2",
                   "level": "main",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 164,
-                    "to": 168
+                    "file": "/pdfs/mathematics/class-11/permutation-and-combination/ex2-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 70,
@@ -1244,9 +1160,7 @@
                   "short": "Exercise 3",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 169,
-                    "to": 174
+                    "file": "/pdfs/mathematics/class-11/permutation-and-combination/ex3-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 60,
@@ -1263,9 +1177,7 @@
                   "short": "Exercise 4",
                   "level": "advanced",
                   "questions": {
-                    "volume": "m11-v3",
-                    "from": 175,
-                    "to": 177
+                    "file": "/pdfs/mathematics/class-11/permutation-and-combination/ex4-questions.pdf"
                   },
                   "solutions": null,
                   "questionCount": 20,
@@ -1548,73 +1460,478 @@
               "id": "determinants-matrices",
               "no": 1,
               "title": "Determinants & Matrices",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/determinants-matrices/ex1-questions.pdf"
+                  },
+                  "questionCount": 75
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/determinants-matrices/ex2-questions.pdf"
+                  },
+                  "questionCount": 145
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/determinants-matrices/ex3-questions.pdf"
+                  },
+                  "questionCount": 70
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/determinants-matrices/ex4-questions.pdf"
+                  },
+                  "questionCount": 45
+                }
+              ]
             },
             {
               "id": "relation-function-ii-and-inverse-functions",
               "no": 2,
               "title": "Relation, Function-II and Inverse Functions",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/relation-function-ii-and-inverse-functions/ex1-questions.pdf"
+                  },
+                  "questionCount": 80
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/relation-function-ii-and-inverse-functions/ex2-questions.pdf"
+                  },
+                  "questionCount": 80
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/relation-function-ii-and-inverse-functions/ex3-questions.pdf"
+                  },
+                  "questionCount": 80
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/relation-function-ii-and-inverse-functions/ex4-questions.pdf"
+                  },
+                  "questionCount": 35
+                }
+              ]
             },
             {
               "id": "continuity-differentiability-differentiation",
               "no": 3,
               "title": "Continuity Differentiability & Differentiation",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/continuity-differentiability-differentiation/ex1-questions.pdf"
+                  },
+                  "questionCount": 65
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/continuity-differentiability-differentiation/ex2-questions.pdf"
+                  },
+                  "questionCount": 75
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/continuity-differentiability-differentiation/ex3-questions.pdf"
+                  },
+                  "questionCount": 65
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/continuity-differentiability-differentiation/ex4-questions.pdf"
+                  },
+                  "questionCount": 30
+                }
+              ]
             },
             {
               "id": "application-of-derivative",
               "no": 4,
               "title": "Application of Derivative",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/application-of-derivative/ex1-questions.pdf"
+                  },
+                  "questionCount": 80
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/application-of-derivative/ex2-questions.pdf"
+                  },
+                  "questionCount": 100
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/application-of-derivative/ex3-questions.pdf"
+                  },
+                  "questionCount": 110
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/application-of-derivative/ex4-questions.pdf"
+                  },
+                  "questionCount": 70
+                }
+              ]
             },
             {
               "id": "indefinite-integration",
               "no": 5,
               "title": "Indefinite Integration",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/indefinite-integration/ex1-questions.pdf"
+                  },
+                  "questionCount": 80
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/indefinite-integration/ex2-questions.pdf"
+                  },
+                  "questionCount": 45
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/indefinite-integration/ex3-questions.pdf"
+                  },
+                  "questionCount": 65
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/indefinite-integration/ex4-questions.pdf"
+                  },
+                  "questionCount": 5
+                }
+              ]
             },
             {
               "id": "definite-integration-area-under-curves",
               "no": 6,
               "title": "Definite Integration, Area under curves",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/definite-integration-area-under-curves/ex1-questions.pdf"
+                  },
+                  "questionCount": 90
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/definite-integration-area-under-curves/ex2-questions.pdf"
+                  },
+                  "questionCount": 155
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/definite-integration-area-under-curves/ex3-questions.pdf"
+                  },
+                  "questionCount": 80
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/definite-integration-area-under-curves/ex4-questions.pdf"
+                  },
+                  "questionCount": 65
+                }
+              ]
             },
             {
               "id": "differential-equations",
               "no": 7,
               "title": "Differential Equations",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/differential-equations/ex1-questions.pdf"
+                  },
+                  "questionCount": 60
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/differential-equations/ex2-questions.pdf"
+                  },
+                  "questionCount": 90
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/differential-equations/ex3-questions.pdf"
+                  },
+                  "questionCount": 50
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/differential-equations/ex4-questions.pdf"
+                  },
+                  "questionCount": 20
+                }
+              ]
             },
             {
               "id": "vectors-3-dimensional-geometry",
               "no": 8,
               "title": "Vectors & 3-Dimensional Geometry",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/vectors-3-dimensional-geometry/ex1-questions.pdf"
+                  },
+                  "questionCount": 135
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/vectors-3-dimensional-geometry/ex2-questions.pdf"
+                  },
+                  "questionCount": 190
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/vectors-3-dimensional-geometry/ex3-questions.pdf"
+                  },
+                  "questionCount": 80
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/vectors-3-dimensional-geometry/ex4-questions.pdf"
+                  },
+                  "questionCount": 85
+                }
+              ]
             },
             {
               "id": "probability",
               "no": 9,
               "title": "Probability",
-              "status": "coming-soon",
+              "status": "live",
               "learn": null,
-              "exercises": []
+              "exercises": [
+                {
+                  "id": "ex1",
+                  "type": "basic-objective",
+                  "title": "Basic Objective Questions",
+                  "short": "Exercise 1",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/probability/ex1-questions.pdf"
+                  },
+                  "questionCount": 60
+                },
+                {
+                  "id": "ex2",
+                  "type": "pyq-main",
+                  "title": "Previous Year JEE Main Questions",
+                  "short": "Exercise 2",
+                  "level": "main",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/probability/ex2-questions.pdf"
+                  },
+                  "questionCount": 75
+                },
+                {
+                  "id": "ex3",
+                  "type": "advanced-objective",
+                  "title": "Advanced Objective Questions",
+                  "short": "Exercise 3",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/probability/ex3-questions.pdf"
+                  },
+                  "questionCount": 65
+                },
+                {
+                  "id": "ex4",
+                  "type": "pyq-advanced",
+                  "title": "Previous Year JEE Advanced Questions",
+                  "short": "Exercise 4",
+                  "level": "advanced",
+                  "questions": {
+                    "file": "/pdfs/mathematics/class-12/probability/ex4-questions.pdf"
+                  },
+                  "questionCount": 50
+                }
+              ]
             }
           ],
           "icon": "math"

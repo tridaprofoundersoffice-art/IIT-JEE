@@ -536,7 +536,7 @@ function compass(){
   // Weak spot: highest wrong ratio with at least 5 marked
   let weak = null;
   for(const it of live){ const s = practiceStats(it); if(s.marked >= 5){ const r = s.wrong / s.marked; if(r >= .3 && (!weak || r > weak.r)) weak = { it, r }; } }
-  if(weak) tips.push({ icon: IC.target, bg:'var(--gold-50)', title: `Weak spot: ${weak.it.ch.title}`, sub: `${Math.round(weak.r*100)}% of marked questions were wrong. Re-read the theory, then retry.`, href: `#/learn/${weak.it.cls.id}/${weak.it.subj.id}/${weak.it.ch.id}` });
+  if(weak) tips.push({ icon: IC.target, bg:'var(--gold-50)', title: `Weak spot: ${weak.it.ch.title}`, sub: `${Math.round(weak.r*100)}% of marked questions were wrong. ${weak.it.ch.learn ? 'Re-read the theory, then retry.' : 'Retry the ones you got wrong.'}`, href: weak.it.ch.learn ? `#/learn/${weak.it.cls.id}/${weak.it.subj.id}/${weak.it.ch.id}` : `#/practice/${weak.it.cls.id}/${weak.it.subj.id}/${weak.it.ch.id}` });
   // Ladder: Main level (Ex 1-2) before Advanced (Ex 3-4)
   for(const it of live){
     const main = it.ch.exercises.filter(e => e.level === 'main'), adv = it.ch.exercises.filter(e => e.level === 'advanced');
@@ -552,14 +552,14 @@ function compass(){
   // Theory before practice
   for(const it of live){
     const s = practiceStats(it);
-    if(s.marked > 0 && learnPct(it) < 25){ tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read the theory for ${it.ch.title}`, sub: `You've started practising but read ${learnPct(it)}% of the theory and solved examples.`, href: `#/learn/${it.cls.id}/${it.subj.id}/${it.ch.id}` }); break; }
+    if(it.ch.learn && s.marked > 0 && learnPct(it) < 25){ tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read the theory for ${it.ch.title}`, sub: `You've started practising but read ${learnPct(it)}% of the theory and solved examples.`, href: `#/learn/${it.cls.id}/${it.subj.id}/${it.ch.id}` }); break; }
   }
   // Fresh start
   if(!tips.length){
     const first = live.find(it => it.subj.id === S.ctx.subj && it.cls.id === S.ctx.cls) || live[0];
     if(first){
       const ex1 = first.ch.exercises[0];
-      tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read: ${first.ch.title}`, sub: 'Theory and solved examples first. Mark your notes in the margins.', href: `#/learn/${first.cls.id}/${first.subj.id}/${first.ch.id}` });
+      if(first.ch.learn) tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read: ${first.ch.title}`, sub: 'Theory and solved examples first. Mark your notes in the margins.', href: `#/learn/${first.cls.id}/${first.subj.id}/${first.ch.id}` });
       if(ex1) tips.push({ icon: IC.practice, bg:'var(--gold-50)', title: `Then practise ${ex1.short}: ${ex1.title}`, sub: `${ex1.questionCount || ''} questions · JEE Main level`, href: `#/practice/${first.cls.id}/${first.subj.id}/${first.ch.id}/${ex1.id}` });
     }
   }
@@ -681,7 +681,7 @@ function chapterList(mode){
   if(!subj) return comingSoon();
   return `<div class="list">${subj.chapters.map(ch => {
     const it = { cls, subj, ch, key: chKey(cls.id, subj.id, ch.id) };
-    const live = ch.status === 'live';
+    const live = ch.status === 'live' && (mode !== 'learn' || !!ch.learn);
     let right = `<span class="tag soon">Coming soon</span>`, meta = '';
     if(live && mode === 'learn'){
       const p = learnPct(it); const v = volume(ch.learn.volume);
@@ -719,13 +719,13 @@ function viewChapter(clsId, sid, chid){
   $('#main').innerHTML = `<div class="page view">
     <div class="crumbs"><a href="#/practice">Practice</a><span>/</span><span>${esc(subj.name)}</span></div>
     <div class="page-head"><div><h1>${esc(ch.title)}</h1><p>Chapter ${ch.no} · ${ch.exercises.length} exercises · ${practiceStats(it).total} questions</p></div>
-      <a class="btn btn-line" href="#/learn/${clsId}/${sid}/${chid}">${lp ? `Theory · ${lp}% read` : 'Read the theory'}</a></div>
+      ${ch.learn ? `<a class="btn btn-line" href="#/learn/${clsId}/${sid}/${chid}">${lp ? `Theory · ${lp}% read` : 'Read the theory'}</a>` : ''}</div>
     <div class="list">${ch.exercises.map((ex, i) => {
       const m = tally(marksFor(key, ex.id)); const n = ex.questionCount || 0;
       const s = { total: n, ...m, marked: m.solved + m.wrong + m.revisit };
       return `<a class="ex-row lvl-${ex.level === 'advanced' ? 'adv' : 'main'}" href="#/practice/${clsId}/${sid}/${chid}/${ex.id}">
         <span class="ex-num">${i+1}</span>
-        <div><h3>${esc(ex.title)}</h3><div class="meta"><span class="tag ${ex.level === 'advanced' ? 'adv' : 'main'}">JEE ${ex.level === 'advanced' ? 'Advanced' : 'Main'} level</span><span>${n ? n + ' questions' : ''}</span><span>·</span><span>${ex.solutions ? 'Detailed solutions' : 'Answer key'}</span></div></div>
+        <div><h3>${esc(ex.title)}</h3><div class="meta"><span class="tag ${ex.level === 'advanced' ? 'adv' : 'main'}">JEE ${ex.level === 'advanced' ? 'Advanced' : 'Main'} level</span><span>${n ? n + ' questions' : ''}</span>${ex.solutions || ex.answerKey ? `<span>·</span><span>${ex.solutions ? 'Detailed solutions' : 'Answer key'}</span>` : ''}</div></div>
         <div class="ex-prog">${segBar(s)}</div>
         <span class="chev">${IC.chev}</span></a>`;
     }).join('')}</div>
@@ -821,7 +821,7 @@ async function viewWorkspace(clsId, sid, chid, exId, q){
       <a class="icon-btn" href="#/practice/${clsId}/${sid}/${chid}" aria-label="Back to chapter">${IC.back}</a>
       <div class="title"><h2>${esc(ch.title)} · ${esc(ex.short)}</h2><small>${esc(ex.title)}</small></div>
       <span class="pg" id="pgInfo"></span>
-      <button class="btn btn-primary btn-sm" id="solBtn">${IC.solution}<span class="hide-mobile">${solLabel}</span></button>
+      ${solSrc ? `<button class="btn btn-primary btn-sm" id="solBtn">${IC.solution}<span class="hide-mobile">${solLabel}</span></button>` : ''}
       ${n ? `<button class="icon-btn" id="stripBtn" aria-label="Questions" title="Questions" aria-pressed="true">${IC.list}</button>` : ''}
     </div>
     <div class="ws-body" id="wsBody">
@@ -874,7 +874,7 @@ async function viewWorkspace(clsId, sid, chid, exId, q){
     } else if(open) solViewer.relayout();
     viewer.relayout();
   }
-  $('#solBtn').onclick = () => toggleSol();
+  if(solSrc) $('#solBtn').onclick = () => toggleSol();
   $('#solClose').onclick = () => toggleSol(false);
   const onKey = e => {
     if(e.target.matches('input,textarea,select')) return;
