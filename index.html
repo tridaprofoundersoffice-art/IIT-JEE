@@ -251,6 +251,10 @@ button.row{width:100%;text-align:left}
 .markbar button[aria-pressed="true"].m-revisit{background:var(--gold-100)}
 .markbar-label{padding:4px 16px 8px;font-size:13px;font-weight:600}
 .markbar-label span{color:var(--text-3);font-weight:400}
+.qjump{display:flex;gap:6px;padding:0 16px 10px;flex-wrap:wrap}
+.qjump .chip{display:inline-flex;align-items:center;gap:6px;font-size:12.5px}
+.qjump .chip svg{width:15px;height:15px}
+.qjump .chip-sol{background:var(--gold-100);color:var(--accent-ink);font-weight:600}
 
 /* popover / modal */
 .scrim{position:fixed;inset:0;background:rgba(10,14,26,.45);display:grid;place-items:center;z-index:100;animation:fade .2s}
@@ -279,6 +283,81 @@ button.row{width:100%;text-align:left}
 [data-theme="dark"] .toast{background:var(--navy-600)}
 
 .only-mobile{display:none!important}
+/* ===== Focus workspace: no side menu ===== */
+.app.in-ws{grid-template-columns:1fr}
+.app.in-ws .rail{display:none}
+.ws-practice{grid-template-rows:auto 1fr auto}
+.ws-practice .ws-body{grid-template-columns:1fr}
+/* question bar */
+.qbar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;padding:8px 14px;background:var(--bg);border-top:1px solid var(--line);min-height:62px}
+.qb-sel{display:flex;align-items:center;gap:10px}
+.qb-q{font-family:var(--f-display);font-weight:700;font-size:20px;min-width:62px;line-height:1}
+.qb-q small{display:block;font:500 11.5px var(--f-body);color:var(--text-3);margin-top:3px}
+.qb-marks{display:flex;gap:4px}
+.qm{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 11px;border-radius:10px;background:var(--surface-2);font-weight:600;font-size:13px;transition:background .15s,transform .1s}
+.qm:active{transform:scale(.97)}
+.qm svg{width:16px;height:16px}
+.qm-solved{color:var(--ok)} .qm-wrong{color:var(--bad)} .qm-revisit{color:var(--accent-ink)}
+.qm-solved[aria-pressed="true"]{background:var(--ok-bg);box-shadow:inset 0 0 0 1.5px var(--ok)}
+.qm-wrong[aria-pressed="true"]{background:var(--bad-bg);box-shadow:inset 0 0 0 1.5px var(--bad)}
+.qm-revisit[aria-pressed="true"]{background:var(--gold-100);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.qb-solbtn{height:38px}
+.qb-strip{position:relative;display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding:4px 2px;scroll-padding:0 40px}
+.qc{flex:none;min-width:36px;height:36px;padding:0 6px;border-radius:10px;background:var(--surface-2);font-weight:600;font-size:13px;font-variant-numeric:tabular-nums;transition:background .15s}
+.qc:hover{background:var(--surface-3)}
+.qc.solved{background:var(--ok-bg);color:var(--ok)} .qc.wrong{background:var(--bad-bg);color:var(--bad)} .qc.revisit{background:var(--gold-100);color:var(--accent-ink)}
+.qc.sel{box-shadow:0 0 0 2px var(--text);position:relative}
+.qb-end{display:flex;align-items:center;gap:8px}
+.qb-counts,.qgp-head span{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;color:var(--text-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.qb-counts i,.qgp-head i{width:8px;height:8px;border-radius:2px;display:inline-block;margin-left:4px}
+.d-ok{background:var(--ok)} .d-bad{background:var(--bad)} .d-rev{background:var(--gold)}
+.qgrid-pop{width:min(420px,calc(100vw - 16px));padding:14px}
+.qgp-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;gap:10px}
+.qgp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:6px;max-height:50vh;overflow:auto}
+.qgp-grid .qc{width:100%}
+/* solution card */
+.solcard-wrap{position:absolute;inset:0;z-index:40;background:rgba(10,14,26,.28);display:flex;justify-content:center;align-items:stretch;padding:18px;animation:fade .2s}
+.solcard{width:min(860px,100%);display:flex;flex-direction:column;background:var(--surface);border-radius:var(--r-lg);box-shadow:var(--shadow-lg);overflow:hidden;animation:pop .25s var(--ease)}
+.sc-head{display:flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-bottom:1px solid var(--line)}
+.sc-title{display:flex;flex-direction:column;line-height:1.1;min-width:0}
+.sc-kicker{font-size:11.5px;font-weight:600;color:var(--accent-ink);text-transform:uppercase;letter-spacing:.05em}
+.sc-title b{font-family:var(--f-display);font-size:20px}
+.sc-title b small{font:500 12.5px var(--f-body);color:var(--text-3)}
+.sc-mode{margin-left:auto}
+.sc-mode button{font-size:12.5px;padding:6px 10px;white-space:nowrap}
+.sc-nav{display:flex;gap:2px}
+.sc-nav .icon-btn:disabled{opacity:.3;pointer-events:none}
+.sc-body{flex:1;overflow:auto;background:var(--canvas);padding:16px;display:flex;flex-direction:column;align-items:center;min-height:0}
+.sc-body .sc-full{width:100%;height:100%;align-self:stretch}
+.sc-stack{display:flex;flex-direction:column;gap:2px;background:#fff;border-radius:6px;box-shadow:0 1px 3px rgba(18,24,42,.12);overflow:hidden;padding:6px 0}
+.sc-stack canvas{display:block}
+.sc-note{margin:0 0 10px;font-size:13px;color:var(--text-2);align-self:stretch}
+.sc-loading{padding:60px 0}
+.sc-foot{display:flex;align-items:center;gap:12px;padding:10px 18px;border-top:1px solid var(--line);flex-wrap:wrap}
+.sc-marks{display:flex;gap:6px;margin-left:auto}
+@media (max-width:900px){
+  .qbar{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"sel sel" "strip end";row-gap:6px;padding:8px 10px calc(8px + env(safe-area-inset-bottom))}
+  .qb-sel{grid-area:sel} .qb-strip{grid-area:strip} .qb-end{grid-area:end}
+  .qb-sel .qb-solbtn{margin-left:auto}
+  .qb-counts{display:none}
+}
+@media (max-width:680px){
+  .qm span{display:none}
+  .qm{padding:0 12px}
+  .solcard-wrap{padding:0;background:var(--bg)}
+  .solcard{border-radius:0;box-shadow:none}
+  .sc-head{padding:8px 8px 8px 14px;flex-wrap:wrap}
+  .sc-mode{order:3;width:100%;margin:2px 0 0}
+  .sc-body{padding:10px}
+  .sc-foot{padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+  .sc-foot .muted{display:none}
+  .sc-marks{margin:0;width:100%}
+  .sc-marks .qm{flex:1;justify-content:center}
+  .sc-marks .qm span{display:inline}
+  .ws-practice .toolbar{bottom:10px}
+  .ws-practice.card-on .qb-sel{display:none}
+  .ws-practice.card-on .qbar{grid-template-areas:"strip end"}
+}
 [hidden]{display:none!important}
 .ctx-mobile{display:none}
 .scroller{touch-action:pan-x pan-y}
@@ -461,7 +540,7 @@ const S = { data: null, ctx: { cls: '11', subj: 'mathematics' }, cleanup: null }
 function findClass(id){ return S.data.classes.find(c => c.id === id); }
 function findSubject(cls, sid){ return findClass(cls)?.subjects.find(s => s.id === sid); }
 function findChapter(cls, sid, chid){ return findSubject(cls, sid)?.chapters.find(c => c.id === chid); }
-function volume(id){ return S.data.volumes.find(v => v.id === id); }
+function volume(id){ return (S.data.volumes || []).find(v => v.id === id); }
 const chKey = (cls, sid, chid) => `${cls}/${sid}/${chid}`;
 function allLiveChapters(){
   const out = [];
@@ -536,7 +615,7 @@ function compass(){
   // Weak spot: highest wrong ratio with at least 5 marked
   let weak = null;
   for(const it of live){ const s = practiceStats(it); if(s.marked >= 5){ const r = s.wrong / s.marked; if(r >= .3 && (!weak || r > weak.r)) weak = { it, r }; } }
-  if(weak) tips.push({ icon: IC.target, bg:'var(--gold-50)', title: `Weak spot: ${weak.it.ch.title}`, sub: `${Math.round(weak.r*100)}% of marked questions were wrong. ${weak.it.ch.learn ? 'Re-read the theory, then retry.' : 'Retry the ones you got wrong.'}`, href: weak.it.ch.learn ? `#/learn/${weak.it.cls.id}/${weak.it.subj.id}/${weak.it.ch.id}` : `#/practice/${weak.it.cls.id}/${weak.it.subj.id}/${weak.it.ch.id}` });
+  if(weak) tips.push({ icon: IC.target, bg:'var(--gold-50)', title: `Weak spot: ${weak.it.ch.title}`, sub: `${Math.round(weak.r*100)}% of marked questions were wrong. Re-read the theory, then retry.`, href: `#/learn/${weak.it.cls.id}/${weak.it.subj.id}/${weak.it.ch.id}` });
   // Ladder: Main level (Ex 1-2) before Advanced (Ex 3-4)
   for(const it of live){
     const main = it.ch.exercises.filter(e => e.level === 'main'), adv = it.ch.exercises.filter(e => e.level === 'advanced');
@@ -552,14 +631,14 @@ function compass(){
   // Theory before practice
   for(const it of live){
     const s = practiceStats(it);
-    if(it.ch.learn && s.marked > 0 && learnPct(it) < 25){ tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read the theory for ${it.ch.title}`, sub: `You've started practising but read ${learnPct(it)}% of the theory and solved examples.`, href: `#/learn/${it.cls.id}/${it.subj.id}/${it.ch.id}` }); break; }
+    if(s.marked > 0 && learnPct(it) < 25){ tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read the theory for ${it.ch.title}`, sub: `You've started practising but read ${learnPct(it)}% of the theory and solved examples.`, href: `#/learn/${it.cls.id}/${it.subj.id}/${it.ch.id}` }); break; }
   }
   // Fresh start
   if(!tips.length){
     const first = live.find(it => it.subj.id === S.ctx.subj && it.cls.id === S.ctx.cls) || live[0];
     if(first){
       const ex1 = first.ch.exercises[0];
-      if(first.ch.learn) tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read: ${first.ch.title}`, sub: 'Theory and solved examples first. Mark your notes in the margins.', href: `#/learn/${first.cls.id}/${first.subj.id}/${first.ch.id}` });
+      tips.push({ icon: IC.learn, bg:'var(--bad-bg)', title: `Read: ${first.ch.title}`, sub: 'Theory and solved examples first. Mark your notes in the margins.', href: `#/learn/${first.cls.id}/${first.subj.id}/${first.ch.id}` });
       if(ex1) tips.push({ icon: IC.practice, bg:'var(--gold-50)', title: `Then practise ${ex1.short}: ${ex1.title}`, sub: `${ex1.questionCount || ''} questions · JEE Main level`, href: `#/practice/${first.cls.id}/${first.subj.id}/${first.ch.id}/${ex1.id}` });
     }
   }
@@ -636,7 +715,7 @@ function viewHome(){
   const first = ctxLive[0] || live[0];
   const hero = recent
     ? { k:'Continue where you left off', t: recent.title, s: recent.sub, href: recent.route, cta:'Continue' }
-    : { k:'Start here', t: first ? first.ch.title : 'Welcome', s: 'Read the theory, then work through Exercise 1 with your pen.', href: first ? `#/learn/${first.cls.id}/${first.subj.id}/${first.ch.id}` : '#/learn', cta:'Start learning' };
+    : { k:'Start here', t: first ? first.ch.title : 'Welcome', s: first && first.ch.exercises.length ? 'Read the theory, then work through Exercise 1 with your pen.' : 'Theory and solved examples. Write your notes right on the page.', href: first ? `#/learn/${first.cls.id}/${first.subj.id}/${first.ch.id}` : '#/learn', cta:'Start learning' };
   const acc = totals.marked ? Math.round(100 * totals.solved / totals.marked) : null;
   $('#main').innerHTML = `<div class="page view">
     <div class="greet">
@@ -662,7 +741,14 @@ function viewHome(){
         <div><h3>${esc(t.title)}</h3><div class="meta">${esc(t.sub)}</div></div><span class="chev">${IC.chev}</span></a>`).join('')}
     </div>
     <div class="section-title">${esc(findSubject(S.ctx.cls, S.ctx.subj)?.name || '')} · ${esc(findClass(S.ctx.cls)?.name || '')}</div>
-    ${ctxLive.length ? `<div class="list">${ctxLive.map(it => { const s = practiceStats(it); const lp = learnPct(it); return `
+    ${ctxLive.length ? `<div class="list">${ctxLive.map(it => { const s = practiceStats(it); const lp = learnPct(it);
+      if(!it.ch.exercises.length) return `
+      <a class="row" href="#/learn/${it.cls.id}/${it.subj.id}/${it.ch.id}">
+        <span class="no">${String(it.ch.no).padStart(2,'0')}</span>
+        <div><h3>${esc(it.ch.title)}</h3><div class="meta"><span>Theory ${lp}%</span><span>·</span><span>Learn</span></div></div>
+        <div class="right"><div class="prog hide-mobile"><div class="bar"><i class="b-navy" style="width:${lp}%"></i></div><small>${lp}% read</small></div><span class="chev">${IC.chev}</span></div>
+      </a>`;
+      return `
       <a class="row" href="#/practice/${it.cls.id}/${it.subj.id}/${it.ch.id}">
         <span class="no">${String(it.ch.no).padStart(2,'0')}</span>
         <div><h3>${esc(it.ch.title)}</h3><div class="meta"><span>Theory ${lp}%</span><span>·</span><span>${s.marked}/${s.total} questions marked</span></div></div>
@@ -681,11 +767,12 @@ function chapterList(mode){
   if(!subj) return comingSoon();
   return `<div class="list">${subj.chapters.map(ch => {
     const it = { cls, subj, ch, key: chKey(cls.id, subj.id, ch.id) };
-    const live = ch.status === 'live' && (mode !== 'learn' || !!ch.learn);
-    let right = `<span class="tag soon">Coming soon</span>`, meta = '';
+    const live = ch.status === 'live' && (mode === 'learn' ? !!ch.learn : ch.exercises.length > 0);
+    let right = `<span class="tag soon">${ch.status === 'live' && mode !== 'learn' ? 'Practice coming soon' : 'Coming soon'}</span>`, meta = '';
+    if(!live && ch.status === 'live' && ch.learn) meta = `<span>Theory and solved examples are in Learn</span>`;
     if(live && mode === 'learn'){
-      const p = learnPct(it); const v = volume(ch.learn.volume);
-      meta = `<span>${esc(v?.title || '')}</span><span>·</span><span>${ch.learn.to - ch.learn.from + 1} pages</span>${learnState(it.key).bm.length ? `<span>·</span><span>${learnState(it.key).bm.length} bookmarked</span>` : ''}`;
+      const p = learnPct(it);
+      meta = `<span>Textbook</span><span>·</span><span>${ch.learn.to - ch.learn.from + 1} pages</span>${learnState(it.key).bm.length ? `<span>·</span><span>${learnState(it.key).bm.length} bookmarked</span>` : ''}`;
       right = `<div class="prog hide-mobile"><div class="bar"><i class="b-navy" style="width:${p}%"></i></div><small>${p}% read</small></div><span class="chev">${IC.chev}</span>`;
     } else if(live){
       const s = practiceStats(it);
@@ -714,18 +801,19 @@ function viewPractice(){
 }
 function viewChapter(clsId, sid, chid){
   const ch = findChapter(clsId, sid, chid); if(!ch || ch.status !== 'live') return notFound();
+  if(!ch.exercises.length) return practiceSoon(clsId, sid, ch);
   const key = chKey(clsId, sid, chid); const subj = findSubject(clsId, sid);
   const it = { cls: findClass(clsId), subj, ch, key }; const lp = learnPct(it);
   $('#main').innerHTML = `<div class="page view">
     <div class="crumbs"><a href="#/practice">Practice</a><span>/</span><span>${esc(subj.name)}</span></div>
     <div class="page-head"><div><h1>${esc(ch.title)}</h1><p>Chapter ${ch.no} · ${ch.exercises.length} exercises · ${practiceStats(it).total} questions</p></div>
-      ${ch.learn ? `<a class="btn btn-line" href="#/learn/${clsId}/${sid}/${chid}">${lp ? `Theory · ${lp}% read` : 'Read the theory'}</a>` : ''}</div>
+      <a class="btn btn-line" href="#/learn/${clsId}/${sid}/${chid}">${lp ? `Theory · ${lp}% read` : 'Read the theory'}</a></div>
     <div class="list">${ch.exercises.map((ex, i) => {
       const m = tally(marksFor(key, ex.id)); const n = ex.questionCount || 0;
       const s = { total: n, ...m, marked: m.solved + m.wrong + m.revisit };
       return `<a class="ex-row lvl-${ex.level === 'advanced' ? 'adv' : 'main'}" href="#/practice/${clsId}/${sid}/${chid}/${ex.id}">
         <span class="ex-num">${i+1}</span>
-        <div><h3>${esc(ex.title)}</h3><div class="meta"><span class="tag ${ex.level === 'advanced' ? 'adv' : 'main'}">JEE ${ex.level === 'advanced' ? 'Advanced' : 'Main'} level</span><span>${n ? n + ' questions' : ''}</span>${ex.solutions || ex.answerKey ? `<span>·</span><span>${ex.solutions ? 'Detailed solutions' : 'Answer key'}</span>` : ''}</div></div>
+        <div><h3>${esc(ex.title)}</h3><div class="meta"><span class="tag ${ex.level === 'advanced' ? 'adv' : 'main'}">JEE ${ex.level === 'advanced' ? 'Advanced' : 'Main'} level</span><span>${n ? n + ' questions' : ''}</span><span>·</span><span>${ex.solutions ? 'Detailed solutions' : 'Solutions coming soon'}</span></div></div>
         <div class="ex-prog">${segBar(s)}</div>
         <span class="chev">${IC.chev}</span></a>`;
     }).join('')}</div>
@@ -761,6 +849,9 @@ function viewTest(){
       <div><span class="c-ico">${IC.target}</span><h4>Speed &amp; accuracy</h4><p>Time per question, accuracy by chapter, and the topics to fix first.</p></div>
     </div></div>`;
 }
+function practiceSoon(clsId, sid, ch){
+  $('#main').innerHTML = `<div class="page view"><div class="empty">${IC.practice}<h3>Practice for ${esc(ch.title)} is coming soon</h3><p>Exercises with detailed solutions are being prepared. The theory and solved examples are ready in Learn.</p><a class="btn btn-primary" href="#/learn/${clsId}/${sid}/${ch.id}">Open in Learn</a></div></div>`;
+}
 function notFound(){ $('#main').innerHTML = `<div class="page view"><div class="empty">${IC.book}<h3>Not found</h3><p>This chapter or exercise isn't available yet.</p><a class="btn btn-ghost" href="#/home">Go home</a></div></div>`; }
 
 /* ---------------- Reader (Learn) ---------------- */
@@ -772,7 +863,7 @@ async function viewReader(clsId, sid, chid, q){
   $('#main').innerHTML = `<div class="ws view">
     <div class="ws-top">
       <a class="icon-btn" href="#/learn" aria-label="Back to Learn">${IC.back}</a>
-      <div class="title"><h2>${esc(ch.title)}</h2><small>Learn · ${esc(src.volumeTitle || '')}</small></div>
+      <div class="title"><h2>${esc(ch.title)}</h2><small>Learn · Textbook${src.volumeTitle ? ' · ' + esc(src.volumeTitle) : ''}</small></div>
       <div class="chips">${L.sections.map(s => `<button class="chip" data-goto="${s.page}">${esc(s.label)}</button>`).join('')}</div>
       <span class="pg" id="pgInfo"></span>
       <button class="icon-btn" id="bmBtn" aria-label="Bookmark this page" title="Bookmark this page">${IC.bookmark}</button>
@@ -808,82 +899,217 @@ async function viewReader(clsId, sid, chid, q){
 /* ---------------- Workspace (Practice) ---------------- */
 async function viewWorkspace(clsId, sid, chid, exId, q){
   const ch = findChapter(clsId, sid, chid); const ex = ch?.exercises.find(e => e.id === exId);
+  if(ch && !ex && !ch.exercises.length) return practiceSoon(clsId, sid, ch);
   if(!ch || !ex) return notFound();
   const key = chKey(clsId, sid, chid); const src = resolveSrc(ex.questions);
   const solSrc = resolveSrc(ex.solutions) || resolveSrc(ex.answerKey);
-  const solLabel = ex.solutions ? 'Solutions' : 'Answer key';
+  const solLabel = ex.solutions ? 'Solution' : 'Answer key';
   const n = ex.questionCount || 0;
   let marks = marksFor(key, exId); let sel = +q.get('q') || null;
+  const qPage = k => (ex.questionPages || [])[k - 1] || null;
+  const sPage = k => (ex.solutionPages || [])[k - 1] || null;
   const exState = P.get(`ex:${key}:${exId}`, {});
+  if(!sel && n) sel = clamp(exState.sel || 1, 1, n);
   $('#app').classList.add('in-ws');
-  $('#main').innerHTML = `<div class="ws view">
+  $('#main').innerHTML = `<div class="ws ws-practice view">
     <div class="ws-top">
       <a class="icon-btn" href="#/practice/${clsId}/${sid}/${chid}" aria-label="Back to chapter">${IC.back}</a>
       <div class="title"><h2>${esc(ch.title)} · ${esc(ex.short)}</h2><small>${esc(ex.title)}</small></div>
       <span class="pg" id="pgInfo"></span>
-      ${solSrc ? `<button class="btn btn-primary btn-sm" id="solBtn">${IC.solution}<span class="hide-mobile">${solLabel}</span></button>` : ''}
-      ${n ? `<button class="icon-btn" id="stripBtn" aria-label="Questions" title="Questions" aria-pressed="true">${IC.list}</button>` : ''}
+      ${solSrc ? `<button class="btn btn-ghost btn-sm" id="fullSol" title="Open the whole ${solLabel.toLowerCase()} PDF">${IC.solution}<span class="hide-mobile">All ${ex.solutions ? 'solutions' : 'answers'}</span></button>` : ''}
     </div>
     <div class="ws-body" id="wsBody">
       <div class="pane pane-q"><div class="scroller" id="sc1"></div>${toolbarHTML(true)}</div>
-      <div class="pane pane-s" id="paneS" hidden><div class="pane-head"><span>${solLabel}</span><span class="pg" id="pgInfo2"></span><button class="icon-btn" id="solClose" aria-label="Close ${solLabel}" style="width:30px;height:30px">${IC.close}</button></div><div class="scroller" id="sc2"></div></div>
-      ${n ? `<aside class="strip" id="strip"></aside>` : '<span></span>'}
+      <div class="solcard-wrap" id="cardWrap" hidden></div>
     </div>
+    ${n ? `<div class="qbar" id="qbar"></div>` : ''}
   </div>`;
-  const viewer = new Viewer($('#sc1'), { src, docKey: src.id, editable: true, rough: true, startPage: exState.last || src.from,
+  const viewer = new Viewer($('#sc1'), { src, docKey: src.id, editable: true, rough: true, startPage: (+q.get('q') && qPage(sel)) || exState.last || src.from,
     onPage: p => { const total = (viewer.to - viewer.from + 1); $('#pgInfo').textContent = p > viewer.to ? `Rough page ${p - viewer.to}` : `Page ${p - viewer.from + 1} of ${total}`; exState.last = Math.min(p, viewer.to); saveEx(); } });
   const saveEx = debounce(() => P.set(`ex:${key}:${exId}`, exState), 600);
   wireToolbar(viewer);
-  // Questions strip
-  const narrow = () => matchMedia('(max-width:1024px)').matches;
-  function renderStrip(){
-    const el = $('#strip'); if(!el) return; const t = tally(marks);
-    el.innerHTML = `<div class="strip-head"><h3>Questions</h3>
-      <div class="counts"><span><i style="background:var(--ok)"></i>${t.solved}</span><span><i style="background:var(--bad)"></i>${t.wrong}</span><span><i style="background:var(--gold)"></i>${t.revisit}</span><span class="faint">· ${n - t.solved - t.wrong - t.revisit} left</span></div></div>
-      ${sel ? `<div class="markbar-label">Question ${sel} <span>· how did you do?</span></div>
-      <div class="markbar">${[['solved','Solved',IC.check],['wrong','Wrong',IC.x],['revisit','Revisit',IC.again]].map(([k,l,i]) => `<button class="m-${k}" data-mark="${k}" aria-pressed="${marks[sel]===k}">${i}${l}</button>`).join('')}</div>`
-      : `<div class="markbar-label"><span>Tap a question number to mark it.</span></div>`}
-      <div class="qgrid">${Array.from({length:n}, (_, i) => i+1).map(k => `<button class="q ${marks[k]||''} ${sel===k?'sel':''}" data-q="${k}" aria-label="Question ${k}${marks[k] ? ', ' + marks[k] : ''}">${k}</button>`).join('')}</div>
-      <div class="strip-foot">Marks feed Revise and your Home suggestions. Keyboard: 1 solved · 2 wrong · 3 revisit</div>`;
-    $$('[data-q]', el).forEach(b => b.onclick = () => { sel = +b.dataset.q; renderStrip(); });
+
+  /* ---- question bar ---- */
+  const MARKS = [['solved','Solved',IC.check],['wrong','Wrong',IC.x],['revisit','Revisit',IC.again]];
+  function renderBar(scroll){
+    const el = $('#qbar'); if(!el) return; const t = tally(marks);
+    el.innerHTML = `
+      <div class="qb-sel">
+        <span class="qb-q">Q${sel}<small>of ${n}</small></span>
+        <div class="qb-marks" role="group" aria-label="Mark question ${sel}">${MARKS.map(([k,l,i]) => `<button class="qm qm-${k}" data-mark="${k}" aria-pressed="${marks[sel]===k}" title="${l} (${MARKS.findIndex(m => m[0]===k)+1})">${i}<span>${l}</span></button>`).join('')}</div>
+        ${solSrc ? `<button class="btn btn-primary btn-sm qb-solbtn" data-open-sol>${IC.solution}<span>${solLabel}</span></button>` : `<span class="tag soon qb-solbtn" title="Detailed solutions for this exercise are being added">Solutions coming soon</span>`}
+      </div>
+      <div class="qb-strip" id="qbStrip">${Array.from({length:n}, (_, i) => i+1).map(k => `<button class="qc ${marks[k]||''} ${sel===k?'sel':''}" data-q="${k}" aria-label="Question ${k}${marks[k] ? ', ' + marks[k] : ''}">${k}</button>`).join('')}</div>
+      <div class="qb-end">
+        <span class="qb-counts" title="Solved · Wrong · Revisit"><i class="d-ok"></i>${t.solved}<i class="d-bad"></i>${t.wrong}<i class="d-rev"></i>${t.revisit}</span>
+        <button class="icon-btn" data-grid aria-label="All questions" title="All questions">${IC.list}</button>
+      </div>`;
+    $$('[data-q]', el).forEach(b => b.onclick = () => pick(+b.dataset.q, true));
     $$('[data-mark]', el).forEach(b => b.onclick = () => doMark(b.dataset.mark));
+    el.querySelector('[data-open-sol]')?.addEventListener('click', () => openCard());
+    el.querySelector('[data-grid]').onclick = e => openGrid(e.currentTarget);
+    const s = $(`#qbStrip [data-q="${sel}"]`);
+    if(s && scroll !== false){ const st = $('#qbStrip'); st.scrollTo({ left: s.offsetLeft - st.clientWidth / 2 + s.offsetWidth / 2, behavior: scroll === 'instant' ? 'auto' : 'smooth' }); }
+  }
+  function pick(k, navigate){
+    sel = clamp(k, 1, n); exState.sel = sel; saveEx();
+    renderBar();
+    if(navigate && qPage(sel) && !cardOpen()) viewer.goTo(qPage(sel));
+    if(cardOpen()) card.show(sel);
   }
   function doMark(status){
-    if(!sel) return;
     marks = setMark(key, exId, sel, status);
-    if(marks[sel] && sel < n){ sel = sel + 1; }
-    renderStrip();
+    const advance = marks[sel] && sel < n;
+    if(advance) pick(sel + 1, false); else { renderBar(false); if(cardOpen()) card.paintMarks(); }
   }
-  if(n){
-    if(narrow() && !sel){ $('#strip').classList.add('hidden'); $('#stripBtn').setAttribute('aria-pressed','false'); }
-    renderStrip();
-    if(sel) setTimeout(() => { const b = $(`[data-q="${sel}"]`); b?.classList.add('pulse'); b?.scrollIntoView({ block:'center' }); }, 300);
-    $('#stripBtn').onclick = () => { const h = $('#strip').classList.toggle('hidden'); $('#stripBtn').setAttribute('aria-pressed', String(!h)); };
+  function openGrid(anchor){
+    closeMenus();
+    const t = tally(marks);
+    const m = document.createElement('div'); m.className = 'menu qgrid-pop';
+    m.innerHTML = `<div class="qgp-head"><b>All questions</b><span><i class="d-ok"></i>${t.solved} <i class="d-bad"></i>${t.wrong} <i class="d-rev"></i>${t.revisit} · ${n - t.solved - t.wrong - t.revisit} left</span></div>
+      <div class="qgp-grid">${Array.from({length:n}, (_, i) => i+1).map(k => `<button class="qc ${marks[k]||''} ${sel===k?'sel':''}" data-gq="${k}">${k}</button>`).join('')}</div>`;
+    document.body.appendChild(m);
+    const r = anchor.getBoundingClientRect();
+    m.style.left = Math.max(8, Math.min(innerWidth - m.offsetWidth - 8, r.right - m.offsetWidth)) + 'px';
+    m.style.top = Math.max(8, r.top - m.offsetHeight - 8) + 'px';
+    $$('[data-gq]', m).forEach(b => b.onclick = () => { closeMenus(); pick(+b.dataset.gq, true); });
+    setTimeout(() => document.addEventListener('pointerdown', function h(e){ if(!m.contains(e.target)){ closeMenus(); document.removeEventListener('pointerdown', h); } }), 0);
   }
-  // Solutions
-  let solViewer = null;
-  async function toggleSol(open){
-    const pane = $('#paneS'); const body = $('#wsBody');
-    open = open ?? pane.hidden;
-    pane.hidden = !open; body.classList.toggle('split', open);
-    $('#solBtn').classList.toggle('btn-primary', !open); $('#solBtn').classList.toggle('btn-dark', open);
-    if(open && !solViewer){
-      solViewer = new Viewer($('#sc2'), { src: solSrc, docKey: solSrc.id, editable: false, startPage: solSrc.from,
-        onPage: p => $('#pgInfo2').textContent = `${p - solViewer.from + 1} / ${solViewer.to - solViewer.from + 1}` });
-      await solViewer.load();
-    } else if(open) solViewer.relayout();
-    viewer.relayout();
+
+  /* ---- solution card ---- */
+  const cardOpen = () => !$('#cardWrap').hidden;
+  const card = new SolutionCard($('#cardWrap'), {
+    src: solSrc, label: solLabel, count: n, regionsUrl: ex.solutions ? ex.solutions.file.replace(/\.pdf$/i, '.json') : null,
+    pageFor: sPage,
+    marks: () => marks, markLabels: MARKS,
+    onMark: status => doMark(status),
+    onNav: k => pick(k, false),
+    onClose: () => closeCard(),
+  });
+  function openCard(full){
+    $('#cardWrap').hidden = false; $('#wsBody').classList.add('card-on'); $('.ws-practice').classList.add('card-on');
+    card.open(sel, full);
   }
-  if(solSrc) $('#solBtn').onclick = () => toggleSol();
-  $('#solClose').onclick = () => toggleSol(false);
+  function closeCard(){ $('#cardWrap').hidden = true; $('#wsBody').classList.remove('card-on'); $('.ws-practice').classList.remove('card-on'); card.hide(); }
+  $('#fullSol')?.addEventListener('click', () => openCard(true));
+
   const onKey = e => {
     if(e.target.matches('input,textarea,select')) return;
-    if(n && sel && ['1','2','3'].includes(e.key)) doMark(['solved','wrong','revisit'][+e.key-1]);
+    if(!n) return;
+    if(['1','2','3'].includes(e.key)) doMark(MARKS[+e.key-1][0]);
+    else if(e.key === 'Escape' && cardOpen()) closeCard();
+    else if(e.key.toLowerCase() === 's' && !e.ctrlKey && !e.metaKey && solSrc) cardOpen() ? closeCard() : openCard();
+    else if(cardOpen() && e.key === 'ArrowRight') pick(sel + 1, false);
+    else if(cardOpen() && e.key === 'ArrowLeft') pick(sel - 1, false);
   };
   document.addEventListener('keydown', onKey);
+  if(n) renderBar('instant');
   pushRecent({ route: `#/practice/${clsId}/${sid}/${chid}/${exId}`, title: `${ch.title} · ${ex.short}`, sub: ex.title });
-  S.cleanup = async () => { document.removeEventListener('keydown', onKey); saveEx.flush(); await viewer.destroy(); if(solViewer) await solViewer.destroy(); };
+  S.cleanup = async () => { document.removeEventListener('keydown', onKey); saveEx.flush(); await viewer.destroy(); await card.destroy(); };
   await viewer.load();
+  if(+q.get('q') && solSrc && q.get('sol') === '1') openCard();
+}
+
+/* ---------------- Solution card ----------------
+   Shows one question's worked solution, cut from the solution PDF using the
+   regions file next to it (exN-solutions.json: per question, a list of
+   [page, column, yTop, yBottom]). Falls back to whole pages, then to the full PDF. */
+class SolutionCard {
+  constructor(wrap, o){ Object.assign(this, o); this.wrap = wrap; this.k = null; this.full = false; this.pdf = null; this.regions = undefined; this.token = 0; this.fullViewer = null; }
+  async doc(){
+    if(!this.pdf){ this.task = pdfjsLib.getDocument({ url: this.src.url, disableAutoFetch: true, rangeChunkSize: 262144 }); this.pdf = await this.task.promise; }
+    return this.pdf;
+  }
+  async loadRegions(){
+    if(this.regions !== undefined) return this.regions;
+    this.regions = null;
+    if(this.regionsUrl){ try{ const r = await fetch(asset(this.regionsUrl)); if(r.ok){ const j = await r.json(); if(j.q && j.q.length) this.regions = j; } }catch(e){} }
+    return this.regions;
+  }
+  frame(){
+    if(this.wrap.firstChild) return;
+    this.wrap.innerHTML = `<div class="solcard" role="dialog" aria-label="${esc(this.label)}">
+      <div class="sc-head">
+        <div class="sc-title"><span class="sc-kicker">${esc(this.label)}</span><b id="scQ"></b></div>
+        <div class="seg sc-mode" role="group" aria-label="View"><button data-mode="q" aria-pressed="true">This question</button><button data-mode="all" aria-pressed="false">Whole PDF</button></div>
+        <div class="sc-nav">
+          <button class="icon-btn" data-step="-1" aria-label="Previous question" title="Previous (←)">${IC.back}</button>
+          <button class="icon-btn" data-step="1" aria-label="Next question" title="Next (→)" style="transform:scaleX(-1)">${IC.back}</button>
+          <button class="icon-btn" data-close aria-label="Close" title="Close (Esc)">${IC.close}</button>
+        </div>
+      </div>
+      <div class="sc-body" id="scBody"></div>
+      <div class="sc-foot"><span class="muted">How did you do?</span><div class="sc-marks"></div></div>
+    </div>`;
+    const w = this.wrap;
+    w.querySelector('[data-close]').onclick = () => this.onClose();
+    $$('[data-step]', w).forEach(b => b.onclick = () => this.onNav(clamp(this.k + +b.dataset.step, 1, this.count)));
+    $$('[data-mode]', w).forEach(b => b.onclick = () => { this.full = b.dataset.mode === 'all'; this.render(); });
+    w.addEventListener('pointerdown', e => { if(e.target === w) this.onClose(); });
+  }
+  open(k, full){ this.frame(); this.full = !!full; this.show(k); }
+  show(k){ this.k = k; this.render(); }
+  hide(){ this.token++; }
+  paintMarks(){
+    const m = this.marks()[this.k];
+    this.wrap.querySelector('#scQ').innerHTML = `Q${this.k} <small>of ${this.count}</small>`;
+    this.wrap.querySelector('.sc-marks').innerHTML = this.markLabels.map(([k,l,i]) => `<button class="qm qm-${k}" data-cm="${k}" aria-pressed="${m===k}">${i}<span>${l}</span></button>`).join('');
+    $$('[data-cm]', this.wrap).forEach(b => b.onclick = () => this.onMark(b.dataset.cm));
+    $$('[data-step]', this.wrap).forEach(b => b.disabled = (+b.dataset.step < 0 && this.k <= 1) || (+b.dataset.step > 0 && this.k >= this.count));
+    $$('[data-mode]', this.wrap).forEach(b => b.setAttribute('aria-pressed', String((b.dataset.mode === 'all') === this.full)));
+  }
+  async render(){
+    const tok = ++this.token; this.paintMarks();
+    const body = this.wrap.querySelector('#scBody');
+    if(this.full){
+      if(!this.fullViewer){
+        body.innerHTML = `<div class="scroller sc-full" id="scFull"></div>`;
+        this.fullViewer = new Viewer(body.firstChild, { src: this.src, docKey: this.src.id, editable: false, startPage: this.pageFor(this.k) || this.src.from || 1 });
+        await this.fullViewer.load();
+      } else {
+        if(!body.querySelector('#scFull')){ body.innerHTML = ''; body.appendChild(this.fullViewer.host); this.fullViewer.relayout(); }
+        const p = this.pageFor(this.k); if(p) this.fullViewer.goTo(p);
+      }
+      return;
+    }
+    if(this.fullViewer && body.contains(this.fullViewer.host)) this.fullViewer.host.remove();
+    body.innerHTML = `<div class="sc-loading"><div class="spinner"></div></div>`;
+    try{
+      const [pdf, R] = await Promise.all([this.doc(), this.loadRegions()]);
+      if(tok !== this.token) return;
+      let segs = R && R.q[this.k - 1];
+      let note = '';
+      if(!segs || !segs.length){
+        const p = this.pageFor(this.k);
+        if(!p){ this.full = true; return this.render(); }
+        const pNext = this.pageFor(this.k + 1);
+        segs = [[p, -1, 0, 1]]; if(pNext && pNext > p) segs.push([p + 1, -1, 0, 1]);
+        note = `<p class="sc-note">Showing the page where Q${this.k}'s solution starts.</p>`;
+      }
+      const width = Math.max(260, Math.min(body.clientWidth - 32, 640));
+      const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+      body.innerHTML = note; const stack = document.createElement('div'); stack.className = 'sc-stack'; body.appendChild(stack);
+      for(const [pg, col, y0, y1, xa, xb] of segs){
+        if(tok !== this.token) return;
+        const page = await pdf.getPage(pg); const v1 = page.getViewport({ scale: 1 });
+        // measured column edges when the regions file has them, else the page halves
+        const cx0 = xa != null ? xa * v1.width : (col === 1 ? v1.width / 2 : 0);
+        const cw = xa != null ? (xb - xa) * v1.width : (col === -1 ? v1.width : v1.width / 2);
+        const scale = (width / cw) * dpr;
+        const vp = page.getViewport({ scale, offsetX: -cx0 * scale, offsetY: -y0 * v1.height * scale });
+        const c = document.createElement('canvas');
+        c.width = Math.round(cw * scale); c.height = Math.max(1, Math.round((y1 - y0) * v1.height * scale));
+        c.style.width = width + 'px'; c.style.height = (c.height / dpr) + 'px';
+        stack.appendChild(c);
+        const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
+        await page.render({ canvasContext: ctx, viewport: vp }).promise;
+      }
+      body.scrollTop = 0;
+    }catch(e){
+      if(tok === this.token) body.innerHTML = `<div class="empty"><h3>Couldn't open the solution</h3><p>${esc(e.message || e)}</p></div>`;
+    }
+  }
+  async destroy(){ this.token++; if(this.fullViewer) await this.fullViewer.destroy(); try{ this.task?.destroy(); }catch(e){} }
 }
 
 /* ---------------- Toolbar ---------------- */

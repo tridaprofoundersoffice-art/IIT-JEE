@@ -12,26 +12,28 @@
       ]
     },
     {
-      "source": "/pdfs/(.*)",
+      "source": "/content/(.*)\\.pdf",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" },
         { "key": "Content-Type", "value": "application/pdf" }
       ]
     },
     {
-      "source": "/chapters.json",
+      "source": "/content/(.*)\\.json",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        { "key": "Cache-Control", "value": "public, max-age=3600, stale-while-revalidate=86400" }
       ]
     },
     {
+      "source": "/chapters.json",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
+    },
+    {
       "source": "/",
-      "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
-      ]
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }]
     }
   ],
   "rewrites": [
-    { "source": "/((?!pdfs/|chapters\\.json|favicon).*)", "destination": "/index.html" }
+    { "source": "/((?!content/|chapters\\.json|favicon).*)", "destination": "/index.html" }
   ]
 }
